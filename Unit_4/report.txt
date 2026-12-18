@@ -1,0 +1,6 @@
+SERVER LOG ANALYSIS REPORT
+Lines: 24
+Words: 192
+Characters: 1703
+Severity Counts: {'WARNING': 8, 'ERROR': 8, 'INFO': 8}
+Top 5 Words: [('service', 24), ('event', 24), ('user_login', 24), ('session_active', 24), ('warning', 8)]

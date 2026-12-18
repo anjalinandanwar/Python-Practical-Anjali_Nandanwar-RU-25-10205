@@ -1,0 +1,72 @@
+{
+  "summary": {
+    "CSE": {
+      "count": 3,
+      "min": 64.0,
+      "max": 95.0,
+      "mean": 82.33
+    },
+    "ECE": {
+      "count": 2,
+      "min": 55.0,
+      "max": 92.0,
+      "mean": 73.5
+    },
+    "IT": {
+      "count": 3,
+      "min": 79.0,
+      "max": 90.0,
+      "mean": 84.33
+    },
+    "ME": {
+      "count": 2,
+      "min": 61.0,
+      "max": 71.0,
+      "mean": 66.0
+    }
+  },
+  "filtered_records": [
+    {
+      "ID": "1",
+      "Name": "Aarav",
+      "Category": "CSE",
+      "Score": 88.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "2",
+      "Name": "Diya",
+      "Category": "ECE",
+      "Score": 92.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "4",
+      "Name": "Ananya",
+      "Category": "IT",
+      "Score": 79.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "6",
+      "Name": "Sneha",
+      "Category": "CSE",
+      "Score": 95.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "7",
+      "Name": "Riya",
+      "Category": "IT",
+      "Score": 84.0,
+      "Status": "Active"
+    },
+    {
+      "ID": "10",
+      "Name": "Nikhil",
+      "Category": "IT",
+      "Score": 90.0,
+      "Status": "Active"
+    }
+  ]
+}

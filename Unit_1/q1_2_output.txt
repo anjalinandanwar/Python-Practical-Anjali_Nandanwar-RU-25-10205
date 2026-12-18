@@ -1,0 +1,25 @@
+Enter a paragraph: Cricket is a game of patience, rhythm, and sudden bursts of drama. 
+Whether it is a five-day Test match unfolding slowly under a bright afternoon sun or a frantic T20 chase down to the final ball, 
+the sport blends individual duels with deep team strategy. 
+Every delivery carries its own tiny story—the bowler reading the pitch and shifting the field, the batter waiting for a 
+fraction of a second to decide between defense and attack, and the crowd rising in unison at the sharp crack of leather on willow. 
+It is that balance of quiet tension and explosive moments that keeps fans hooked across generations.
+Enter a candidate password: anjali7423
+
+--- Text Forensics Report ---
+Words: 105 | Sentences: 4
+Chars -> Upper: 6, Lower: 483, Digits: 2, Symbols: 11, Spaces: 104
+Palindromes: []
+Reversed words: ['tekcirC', 'si', 'a', 'emag', 'fo', 'ecneitap', 'mhtyhr', 'dna', 'neddus', 'stsrub', 'fo', 'amard', 'rehtehW', 
+'ti', 'si', 'a', 'yad-evif', 'tseT', 'hctam', 'gnidlofnu', 'ylwols', 'rednu', 'a', 'thgirb', 'noonretfa', 'nus', 'ro', 'a', 
+'citnarf', '02T', 'esahc', 'nwod', 'ot', 'eht', 'lanif', 'llab', 'eht', 'trops', 'sdnelb', 'laudividni', 'sleud', 'htiw', 'peed', 
+'maet', 'ygetarts', 'yrevE', 'yreviled', 'seirrac', 'sti', 'nwo', 'ynit', 'eht—yrots', 'relwob', 'gnidaer', 'eht', 'hctip', 'dna', 
+'gnitfihs', 'eht', 'dleif', 'eht', 'rettab', 'gnitiaw', 'rof', 'a', 'noitcarf', 'fo', 'a', 'dnoces', 'ot', 'ediced', 'neewteb', 
+'esnefed', 'dna', 'kcatta', 'dna', 'eht', 'dworc', 'gnisir', 'ni', 'nosinu', 'ta', 'eht', 'prahs', 'kcarc', 'fo', 'rehtael', 'no',
+ 'wolliw', 'tI', 'si', 'taht', 'ecnalab', 'fo', 'teiuq', 'noisnet', 'dna', 'evisolpxe', 'stnemom', 'taht', 'speek', 'snaf', 'dekooh',
+  'ssorca', 'snoitareneg']
+Masked preview: Cricket is a game of patience, rhythm, and sudden bursts of drama. Whether it is a five-day Test match unfolding slowly under a bright afternoon sun or a frantic 
+T20 chase down to the final ball, the sport blends individual duels with deep team strategy. Every delivery carries its own tiny story—the bowler reading the pitch and shifting the field, 
+the batter waiting for a fraction of a second to decide between defense and attack, and the crowd rising in unison at the sharp crack of leather on willow. 
+It is that balance of quiet tension and explosive moments that keeps fans hooked across generations.
+Password Score: 3/5 | Failed rules: ['Mixed case', 'Contains symbol']

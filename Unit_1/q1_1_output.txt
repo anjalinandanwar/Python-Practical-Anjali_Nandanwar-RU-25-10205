@@ -1,0 +1,66 @@
+=== Number Theory & Pattern Suite ===
+1. Prime Factors & Prime Check
+2. Armstrong & Palindrome Check
+3. GCD & LCM
+4. Numeric Pyramid Pattern
+5. Future Option (Placeholder)
+0. Exit
+Enter choice: 1
+Enter an integer: 3
+Prime: True | Prime factors: [3]
+
+=== Number Theory & Pattern Suite ===
+1. Prime Factors & Prime Check
+2. Armstrong & Palindrome Check
+3. GCD & LCM
+4. Numeric Pyramid Pattern
+5. Future Option (Placeholder)
+0. Exit
+Enter choice: 2
+Enter an integer: 454
+Armstrong: False | Palindrome: True
+
+=== Number Theory & Pattern Suite ===
+1. Prime Factors & Prime Check
+2. Armstrong & Palindrome Check
+3. GCD & LCM
+4. Numeric Pyramid Pattern
+5. Future Option (Placeholder)
+0. Exit
+Enter choice: 3 
+Enter first integer: 1
+Enter second integer: 2
+GCD: 1 | LCM: 2
+
+=== Number Theory & Pattern Suite ===
+1. Prime Factors & Prime Check
+2. Armstrong & Palindrome Check
+3. GCD & LCM
+4. Numeric Pyramid Pattern
+5. Future Option (Placeholder)
+0. Exit
+Enter choice: 4
+Enter number of rows (1-15): 3
+  1
+ 121
+12321
+
+=== Number Theory & Pattern Suite ===
+1. Prime Factors & Prime Check
+2. Armstrong & Palindrome Check
+3. GCD & LCM
+4. Numeric Pyramid Pattern
+5. Future Option (Placeholder)
+0. Exit
+Enter choice: 5
+This feature is under development.
+
+=== Number Theory & Pattern Suite ===
+1. Prime Factors & Prime Check
+2. Armstrong & Palindrome Check
+3. GCD & LCM
+4. Numeric Pyramid Pattern
+5. Future Option (Placeholder)
+0. Exit
+Enter choice: 0
+Exiting...

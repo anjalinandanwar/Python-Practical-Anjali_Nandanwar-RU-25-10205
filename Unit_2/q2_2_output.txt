@@ -1,0 +1,32 @@
+=== Functional Data Pipeline & Recursive Toolkit ===
+1. Recursive Suite (Fib, Fact, Sum, Binary Search)
+2. Pipeline (Filter Negatives, Evens, Discount & Squares)
+3. Show Total Operations
+0. Exit
+Choice: 1
+Fib(7)=13, Fact(5)=120, Sum=70
+Binary Search 19 in [3, 4, 7, 12, 19, 25] -> index 4
+
+=== Functional Data Pipeline & Recursive Toolkit ===
+1. Recursive Suite (Fib, Fact, Sum, Binary Search)
+2. Pipeline (Filter Negatives, Evens, Discount & Squares)
+3. Show Total Operations
+0. Exit
+Choice: 2
+Enter numbers (comma-separated): 1,2,3
+Evens: [2.0] | Squares: [1.0, 4.0, 9.0] | Discounted (>=0): [0.85, 1.7, 2.55]
+
+=== Functional Data Pipeline & Recursive Toolkit ===
+1. Recursive Suite (Fib, Fact, Sum, Binary Search)
+2. Pipeline (Filter Negatives, Evens, Discount & Squares)
+3. Show Total Operations
+0. Exit
+Choice: 3
+Total operations executed: 2
+
+=== Functional Data Pipeline & Recursive Toolkit ===
+1. Recursive Suite (Fib, Fact, Sum, Binary Search)
+2. Pipeline (Filter Negatives, Evens, Discount & Squares)
+3. Show Total Operations
+0. Exit
+Choice: 0

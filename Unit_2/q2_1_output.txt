@@ -1,0 +1,58 @@
+Available Items:
+  P101: USB-C Cable [Electronics] - ₹350.0 (Stock: 25)
+  P102: Notebook [Stationery] - ₹120.0 (Stock: 40)
+  P103: Desk Lamp [Home] - ₹1450.0 (Stock: 10)
+  P104: Mechanical Keyboard [Electronics] - ₹3200.0 (Stock: 8)
+Enter product code to add (or 'checkout'): P101
+Quantity: 2 
+Added 2 x USB-C Cable.
+
+Available Items:
+  P101: USB-C Cable [Electronics] - ₹350.0 (Stock: 23)
+  P102: Notebook [Stationery] - ₹120.0 (Stock: 40)
+  P103: Desk Lamp [Home] - ₹1450.0 (Stock: 10)
+  P104: Mechanical Keyboard [Electronics] - ₹3200.0 (Stock: 8)
+Enter product code to add (or 'checkout'): P102
+Quantity: 5
+Added 5 x Notebook.
+
+Available Items:
+  P101: USB-C Cable [Electronics] - ₹350.0 (Stock: 23)
+  P102: Notebook [Stationery] - ₹120.0 (Stock: 35)
+  P103: Desk Lamp [Home] - ₹1450.0 (Stock: 10)
+  P104: Mechanical Keyboard [Electronics] - ₹3200.0 (Stock: 8)
+Enter product code to add (or 'checkout'): P103
+Quantity: 1
+Added 1 x Desk Lamp.
+
+Available Items:
+  P101: USB-C Cable [Electronics] - ₹350.0 (Stock: 23)
+  P102: Notebook [Stationery] - ₹120.0 (Stock: 35)
+  P103: Desk Lamp [Home] - ₹1450.0 (Stock: 9)
+  P104: Mechanical Keyboard [Electronics] - ₹3200.0 (Stock: 8)
+Enter product code to add (or 'checkout'): P104
+Quantity: 1
+Added 1 x Mechanical Keyboard.
+
+Available Items:
+  P101: USB-C Cable [Electronics] - ₹350.0 (Stock: 23)
+  P102: Notebook [Stationery] - ₹120.0 (Stock: 35)
+  P103: Desk Lamp [Home] - ₹1450.0 (Stock: 9)
+  P104: Mechanical Keyboard [Electronics] - ₹3200.0 (Stock: 7)
+Enter product code to add (or 'checkout'): checkout
+
+================================================
+INVOICE | 2026-12-18 21:20:45
+------------------------------------------------
+USB-C Cable (x2) - ₹700.00
+Notebook (x5) - ₹600.00
+Desk Lamp (x1) - ₹1450.00
+Mechanical Keyboard (x1) - ₹3200.00
+------------------------------------------------
+Categories Purchased : ['Electronics', 'Home', 'Stationery']
+Promo Matched        : ['Electronics']
+Subtotal             : ₹5950.00
+Discount (15%)      : -₹892.50
+GST (18%)           : +₹910.35
+Total Payable        : ₹5967.85
+================================================

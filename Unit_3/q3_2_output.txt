@@ -1,0 +1,5 @@
+=== University Monthly Payroll Report ===
+[E01] Ananya Rao (CSE) -> ₹61500.00
+[E02] Rohan Verma (Library) -> ₹21000.00
+[E03] Meera Nair (Lab) -> ₹13500.00
+Total Monthly Expenditure: ₹96000.00

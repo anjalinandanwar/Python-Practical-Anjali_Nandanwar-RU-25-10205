@@ -1,0 +1,62 @@
+﻿=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 1
+Owner name: Anjali
+Account number (8-12 alphanumeric): abvdghs6778
+Initial balance: 5000
+Account created.
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 1
+Owner name: Yakshita
+Account number (8-12 alphanumeric): vhskwh5677
+Initial balance: 9000
+Account created.
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 2
+Account number: abvdghs6778
+Amount: 4500
+Deposit successful.
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 3
+Account number: vhskwh5677
+Amount: 700
+Withdrawal successful.
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 4
+From account: vhskwh5677
+To account: abvdghs6778
+Amount: 1000
+Transfer successful.
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 5
+New interest rate (e.g., 0.05): 0.07
+Interest rate updated to 7.00%
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 6
+Total Accounts: 2 | Rate: 7.00%
+  abvdghs6778 (Anjali): ₹10500.00
+  vhskwh5677 (Yakshita): ₹7300.00
+
+=== Multi-Account Banking ===
+1. Create Account  2. Deposit  3. Withdraw  4. Transfer
+5. Update Interest Rate  6. View Summary  0. Exit
+Choice: 0
